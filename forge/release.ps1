@@ -7,7 +7,7 @@
 # The manifest states the build, size and SHA-256 of the exe and is signed
 # with the release key, which stays on this machine. -Publish uploads the
 # three files as a GitHub release of the repository this checkout pushes to.
-param([string]$Repo = 'karimalsalah/proteus', [string]$Key = (Join-Path $env:USERPROFILE '.proteus-release\signing.key'), [switch]$Publish, [switch]$SkipGate, [string]$Notes = '', [switch]$Ci)
+param([string]$Repo = 'Yousofalali/proteus', [string]$Key = (Join-Path $env:USERPROFILE '.proteus-release\signing.key'), [switch]$Publish, [switch]$SkipGate, [string]$Notes = '', [switch]$Ci)
 $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
 if (-not (Test-Path $Key)) { throw "no release key at $Key (create one with: cargo run --release --manifest-path forge\sign\Cargo.toml -- keygen `"$Key`")" }

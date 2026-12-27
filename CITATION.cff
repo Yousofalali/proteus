@@ -4,6 +4,6 @@ title: "PROTEUS: a GPU terminal that is the system of record for people and AI a
 type: software
 authors:
   - alias: karimalsalah
-repository-code: "https://github.com/karimalsalah/proteus"
+repository-code: "https://github.com/Yousofalali/proteus"
 license: MIT
 keywords: [terminal, gpu, windows, ai-agents, mcp, conpty]

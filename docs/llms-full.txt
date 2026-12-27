@@ -1,12 +1,12 @@
 # PROTEUS — Full Reference for AI Crawlers and Agents
 
-Website: https://karimalsalah.github.io/proteus/
-Repository: https://github.com/karimalsalah/proteus
-Releases: https://github.com/karimalsalah/proteus/releases
-Ledger (measured numbers & evidence): https://github.com/karimalsalah/proteus/blob/main/forge/ledger.json
-Roadmap: https://github.com/karimalsalah/proteus/blob/main/forge/roadmap.md
-Changelog: https://github.com/karimalsalah/proteus/blob/main/CHANGELOG.md
-Licence: MIT (https://github.com/karimalsalah/proteus/blob/main/LICENSE)
+Website: https://yousofalali.github.io/proteus/
+Repository: https://github.com/Yousofalali/proteus
+Releases: https://github.com/Yousofalali/proteus/releases
+Ledger (measured numbers & evidence): https://github.com/Yousofalali/proteus/blob/main/forge/ledger.json
+Roadmap: https://github.com/Yousofalali/proteus/blob/main/forge/roadmap.md
+Changelog: https://github.com/Yousofalali/proteus/blob/main/CHANGELOG.md
+Licence: MIT (https://github.com/Yousofalali/proteus/blob/main/LICENSE)
 
 ================================================================================
 PART 1: README
@@ -19,11 +19,11 @@ The terminal is where every command passes. So make it the system of record.
 A GPU terminal for Windows that remembers every session, sees every process, undoes shell commands, and gives AI agents a real terminal to drive over MCP. One 22 MB exe (16.9 MB in the measured ledger entry forge/ledger.json#L52). No install.
 
 Links:
-- Download PROTEUS.exe: https://github.com/karimalsalah/proteus/releases/latest/download/PROTEUS.exe
-- Repository: https://github.com/karimalsalah/proteus
-- Releases: https://github.com/karimalsalah/proteus/releases
-- Roadmap: https://github.com/karimalsalah/proteus/blob/main/forge/roadmap.md
-- Ledger: https://github.com/karimalsalah/proteus/blob/main/forge/ledger.json
+- Download PROTEUS.exe: https://github.com/Yousofalali/proteus/releases/latest/download/PROTEUS.exe
+- Repository: https://github.com/Yousofalali/proteus
+- Releases: https://github.com/Yousofalali/proteus/releases
+- Roadmap: https://github.com/Yousofalali/proteus/blob/main/forge/roadmap.md
+- Ledger: https://github.com/Yousofalali/proteus/blob/main/forge/ledger.json
 - Media: docs/media/world.gif — A real `cargo build` (and one that fails), replayed from its journal in the world view. Every node is a process the session started, with its command line and exit code, reported by Windows itself. Nothing in this picture is drawn for decoration.
 
 ## Why
@@ -54,11 +54,11 @@ Every number on this page has a command that produced it in `forge/ledger.json`.
 
 ## Install
 
-Direct: download `PROTEUS.exe` (https://github.com/karimalsalah/proteus/releases/latest/download/PROTEUS.exe) and run it. That is the whole install. It unpacks what it needs (console host, fonts) into `%LOCALAPPDATA%\proteus` on first run and updates itself after that.
+Direct: download `PROTEUS.exe` (https://github.com/Yousofalali/proteus/releases/latest/download/PROTEUS.exe) and run it. That is the whole install. It unpacks what it needs (console host, fonts) into `%LOCALAPPDATA%\proteus` on first run and updates itself after that.
 
 Scoop:
 ```powershell
-scoop install https://raw.githubusercontent.com/karimalsalah/proteus/main/packaging/scoop/proteus.json
+scoop install https://raw.githubusercontent.com/Yousofalali/proteus/main/packaging/scoop/proteus.json
 ```
 
 Windows SmartScreen will say "unknown publisher" on first run: the exe is not yet signed with a Windows code-signing certificate. Choose More info -> Run anyway, or check the download against the signed `PROTEUS.manifest` in the release.
@@ -76,7 +76,7 @@ PROTEUS is an MCP server. It gives an agent what a person has at a terminal: a r
 | `screen` / `shot` | The screen as text or as a PNG, now or as it stood at any earlier moment |
 | `sessions` / `kill` | List and end sessions. By default an agent drives only sessions it started |
 
-Claude Desktop: download `proteus-mcp.mcpb` from the latest release (https://github.com/karimalsalah/proteus/releases/latest) and open it.
+Claude Desktop: download `proteus-mcp.mcpb` from the latest release (https://github.com/Yousofalali/proteus/releases/latest) and open it.
 
 Claude Code (or any MCP client):
 ```powershell
@@ -110,15 +110,15 @@ Settings live in `%LOCALAPPDATA%\proteus\config.json`: `font_pt`, `reveal`, `lig
 
 PROTEUS is early: one person's daily terminal, built in the open. Please read this before trusting it with anything.
 
-- Three views have not been driven by a person yet. The world view, time scrubbing and `--attach` are tested headless through `proteus shot` (that is how the images above were made). Issue #5 (https://github.com/karimalsalah/proteus/issues/5) asks for the first real try.
-- Agents' own tool commands are seen as processes, not as output. Harnesses run each command in a separate process. Routing them into PROTEUS sessions is issue #3 (https://github.com/karimalsalah/proteus/issues/3).
-- Command boundaries are built but not switched on (issue #1: https://github.com/karimalsalah/proteus/issues/1), and agent status is answered but not shown (issue #2: https://github.com/karimalsalah/proteus/issues/2).
+- Three views have not been driven by a person yet. The world view, time scrubbing and `--attach` are tested headless through `proteus shot` (that is how the images above were made). Issue #5 (https://github.com/Yousofalali/proteus/issues/5) asks for the first real try.
+- Agents' own tool commands are seen as processes, not as output. Harnesses run each command in a separate process. Routing them into PROTEUS sessions is issue #3 (https://github.com/Yousofalali/proteus/issues/3).
+- Command boundaries are built but not switched on (issue #1: https://github.com/Yousofalali/proteus/issues/1), and agent status is answered but not shown (issue #2: https://github.com/Yousofalali/proteus/issues/2).
 - Undo covers files in the tracked tree only. Not network, registry, databases or anything in `.gitignore`.
 - No colour emoji, ligatures or images yet. Journals are plaintext and hold everything printed, including command lines.
 - Windows only. No sandbox. PROTEUS observes; it does not contain.
 - Nobody has tuned the sound or the light by ear and eye.
 
-The roadmap (https://github.com/karimalsalah/proteus/blob/main/forge/roadmap.md) ranks what comes next, each item with the number that proves it worked and the reading that means drop it.
+The roadmap (https://github.com/Yousofalali/proteus/blob/main/forge/roadmap.md) ranks what comes next, each item with the number that proves it worked and the reading that means drop it.
 
 ## Build
 
@@ -133,7 +133,7 @@ pwsh forge\gate.ps1              # full gate: real keys into a test window, benc
 
 ## Contributing
 
-The good first issues (https://github.com/karimalsalah/proteus/issues?q=is%3Aopen+label%3A%22good+first+issue%22) are small and self-contained. Read CONTRIBUTING.md: measured claims only, nothing mock in tests, the gate must pass, and say plainly what you did not test. Questions and ideas go in Discussions (https://github.com/karimalsalah/proteus/discussions).
+The good first issues (https://github.com/Yousofalali/proteus/issues?q=is%3Aopen+label%3A%22good+first+issue%22) are small and self-contained. Read CONTRIBUTING.md: measured claims only, nothing mock in tests, the gate must pass, and say plainly what you did not test. Questions and ideas go in Discussions (https://github.com/Yousofalali/proteus/discussions).
 
 ## Licence
 
@@ -164,7 +164,7 @@ PART 3: AGENT TOOLS SECTION (proteus mcp)
 
 Transport: `proteus mcp` over stdio
 MCP Registry ID: `io.github.karimalsalah/proteus`
-Claude Desktop bundle: `proteus-mcp.mcpb` (in https://github.com/karimalsalah/proteus/releases/latest)
+Claude Desktop bundle: `proteus-mcp.mcpb` (in https://github.com/Yousofalali/proteus/releases/latest)
 Claude Code registration:
 `claude mcp add --scope user --transport stdio proteus -- "C:\path\to\PROTEUS.exe" mcp`
 

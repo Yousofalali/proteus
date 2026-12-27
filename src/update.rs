@@ -29,7 +29,7 @@ use crate::paths;
 pub const PUBLIC_KEY: &str = "aa7bddd684b32560e91fb1afc67aba2d9ec33b6741e475c338e0ee4c147a74ac";
 /// Where releases are published. The newest is asked of the API, not of
 /// the "latest" download link, which GitHub caches for a while.
-pub const REPO: &str = "karimalsalah/proteus";
+pub const REPO: &str = "Yousofalali/proteus";
 const MAX_EXE: u64 = 256 << 20;
 
 #[derive(Debug, PartialEq)]

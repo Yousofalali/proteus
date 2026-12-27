@@ -1,14 +1,14 @@
 {
     "version": "0.5.5",
     "description": "GPU terminal for Windows that journals every session, sees every process, undoes shell commands and serves AI agents over MCP",
-    "homepage": "https://github.com/karimalsalah/proteus",
+    "homepage": "https://github.com/Yousofalali/proteus",
     "license": "MIT",
-    "url": "https://github.com/karimalsalah/proteus/releases/download/v0.5.5/PROTEUS.exe#/proteus.exe",
+    "url": "https://github.com/Yousofalali/proteus/releases/download/v0.5.5/PROTEUS.exe#/proteus.exe",
     "hash": "9252b2c240a41d555e240a41d1af790ce41b106eea05ef4759c002b7cf7f6036",
     "bin": "proteus.exe",
     "shortcuts": [["proteus.exe", "PROTEUS"]],
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/karimalsalah/proteus/releases/download/v$version/PROTEUS.exe#/proteus.exe"
+        "url": "https://github.com/Yousofalali/proteus/releases/download/v$version/PROTEUS.exe#/proteus.exe"
     }
 }

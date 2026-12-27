@@ -4,12 +4,12 @@
   "title": "PROTEUS terminal",
   "description": "Windows terminal sessions for agents: spawn, type, wait without polling, lean reads, screenshots.",
   "version": "@VERSION@",
-  "websiteUrl": "https://github.com/karimalsalah/proteus",
-  "repository": { "url": "https://github.com/karimalsalah/proteus", "source": "github" },
+  "websiteUrl": "https://github.com/Yousofalali/proteus",
+  "repository": { "url": "https://github.com/Yousofalali/proteus", "source": "github" },
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/karimalsalah/proteus/releases/download/@TAG@/proteus-mcp.mcpb",
+      "identifier": "https://github.com/Yousofalali/proteus/releases/download/@TAG@/proteus-mcp.mcpb",
       "fileSha256": "@SHA256@",
       "transport": { "type": "stdio" }
     }

@@ -14,7 +14,7 @@
     },
     {
       "id": "site.metadata_and_crawlers",
-      "what": "Open Graph (including og:image:type image/png, 1600x900) and Twitter summary_large_image metadata pointing to https://karimalsalah.github.io/proteus/media/world.png, JSON-LD SoftwareApplication metadata, docs/llms-full.txt (README + AGENTS.md + agent tools section in plain text), docs/robots.txt allowing all, and docs/sitemap.xml for https://karimalsalah.github.io/proteus/",
+      "what": "Open Graph (including og:image:type image/png, 1600x900) and Twitter summary_large_image metadata pointing to https://yousofalali.github.io/proteus/media/world.png, JSON-LD SoftwareApplication metadata, docs/llms-full.txt (README + AGENTS.md + agent tools section in plain text), docs/robots.txt allowing all, and docs/sitemap.xml for https://yousofalali.github.io/proteus/",
       "evidence": "Python json.loads verified JSON-LD SoftwareApplication; xml.etree.ElementTree parsed docs/sitemap.xml; docs/robots.txt and docs/llms-full.txt verified clean against forge/export/forbidden.txt"
     }
   ],

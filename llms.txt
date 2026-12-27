@@ -4,11 +4,11 @@
 
 ## Start here
 
-- [README](https://github.com/karimalsalah/proteus/blob/main/README.md): what it does, install, keys, what is not done
-- [For AI agents](https://github.com/karimalsalah/proteus#for-ai-agents): MCP tools (spawn, send, wait, read, screen, shot, sessions, kill) and how to register the server
-- [Ledger](https://github.com/karimalsalah/proteus/blob/main/forge/ledger.json): what is done with the evidence for each claim, known issues, measured numbers
-- [Roadmap](https://github.com/karimalsalah/proteus/blob/main/forge/roadmap.md): ranked next work, each with a success metric and a kill criterion
-- [CLAUDE.md](https://github.com/karimalsalah/proteus/blob/main/CLAUDE.md): rules and source layout for anyone (person or agent) changing the code
+- [README](https://github.com/Yousofalali/proteus/blob/main/README.md): what it does, install, keys, what is not done
+- [For AI agents](https://github.com/Yousofalali/proteus#for-ai-agents): MCP tools (spawn, send, wait, read, screen, shot, sessions, kill) and how to register the server
+- [Ledger](https://github.com/Yousofalali/proteus/blob/main/forge/ledger.json): what is done with the evidence for each claim, known issues, measured numbers
+- [Roadmap](https://github.com/Yousofalali/proteus/blob/main/forge/roadmap.md): ranked next work, each with a success metric and a kill criterion
+- [CLAUDE.md](https://github.com/Yousofalali/proteus/blob/main/CLAUDE.md): rules and source layout for anyone (person or agent) changing the code
 
 ## Facts
 

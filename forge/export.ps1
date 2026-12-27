@@ -11,7 +11,7 @@
 # forge\export\public\ replace their private counterparts. Afterwards every
 # byte of every file is searched for forge\export\forbidden.txt and the push
 # is refused on any hit.
-param([string]$Repo = 'karimalsalah/proteus', [string]$Message = '', [switch]$DryRun, [switch]$NoKeyCheck)
+param([string]$Repo = 'Yousofalali/proteus', [string]$Message = '', [switch]$DryRun, [switch]$NoKeyCheck)
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 Set-Location $root

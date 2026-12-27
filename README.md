@@ -6,14 +6,14 @@
 
 A GPU terminal for Windows that remembers every session, sees every process, undoes shell commands, and gives AI agents a real terminal to drive over MCP. One 22 MB exe. No install.
 
-[![CI](https://github.com/karimalsalah/proteus/actions/workflows/ci.yml/badge.svg)](https://github.com/karimalsalah/proteus/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/karimalsalah/proteus?label=release)](https://github.com/karimalsalah/proteus/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/karimalsalah/proteus/total)](https://github.com/karimalsalah/proteus/releases)
+[![CI](https://github.com/Yousofalali/proteus/actions/workflows/ci.yml/badge.svg)](https://github.com/Yousofalali/proteus/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Yousofalali/proteus?label=release)](https://github.com/Yousofalali/proteus/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Yousofalali/proteus/total)](https://github.com/Yousofalali/proteus/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)
 ![Rust](https://img.shields.io/badge/Rust-wgpu-orange)
 
-**[Download PROTEUS.exe](https://github.com/karimalsalah/proteus/releases/latest/download/PROTEUS.exe)** · [Code signing policy](CODE_SIGNING_POLICY.md) · [What it does](#what-it-does) · [For agents](#for-ai-agents) · [What is not done](#what-is-not-done) · [Roadmap](forge/roadmap.md)
+**[Download PROTEUS.exe](https://github.com/Yousofalali/proteus/releases/latest/download/PROTEUS.exe)** · [Code signing policy](CODE_SIGNING_POLICY.md) · [What it does](#what-it-does) · [For agents](#for-ai-agents) · [What is not done](#what-is-not-done) · [Roadmap](forge/roadmap.md)
 
 ![A cargo build unfolding in the world view: every node is a real process the session started, every bar a real span, every colour a real exit code](docs/media/world.gif)
 
@@ -77,11 +77,11 @@ Every number on this page has a command that produced it in [`forge/ledger.json`
 
 ## Install
 
-**Direct:** download [`PROTEUS.exe`](https://github.com/karimalsalah/proteus/releases/latest/download/PROTEUS.exe) and run it. That is the whole install. It unpacks what it needs (console host, fonts) into `%LOCALAPPDATA%\proteus` on first run and updates itself after that.
+**Direct:** download [`PROTEUS.exe`](https://github.com/Yousofalali/proteus/releases/latest/download/PROTEUS.exe) and run it. That is the whole install. It unpacks what it needs (console host, fonts) into `%LOCALAPPDATA%\proteus` on first run and updates itself after that.
 
 **Scoop:**
 ```powershell
-scoop install https://raw.githubusercontent.com/karimalsalah/proteus/main/packaging/scoop/proteus.json
+scoop install https://raw.githubusercontent.com/Yousofalali/proteus/main/packaging/scoop/proteus.json
 ```
 
 > Windows SmartScreen will say "unknown publisher" on first run: the exe is not yet signed with a Windows code-signing certificate (an application to SignPath Foundation is in progress; see the [code signing policy](CODE_SIGNING_POLICY.md)). Choose *More info → Run anyway*, or check the download against the signed `PROTEUS.manifest` in the release.
@@ -99,11 +99,11 @@ PROTEUS is an MCP server. It gives an agent what a person has at a terminal: a r
 | `screen` / `shot` | The screen as text or as a PNG, now or as it stood at any earlier moment |
 | `sessions` / `kill` | List and end sessions. By default an agent drives only sessions it started |
 
-**Claude Desktop:** download `proteus-mcp.mcpb` from the [latest release](https://github.com/karimalsalah/proteus/releases/latest) and open it.
+**Claude Desktop:** download `proteus-mcp.mcpb` from the [latest release](https://github.com/Yousofalali/proteus/releases/latest) and open it.
 
 **Claude Code plugin** (MCP server plus a skill on using sessions well; needs `proteus` on PATH, for example via Scoop):
 ```powershell
-claude plugin marketplace add karimalsalah/proteus
+claude plugin marketplace add Yousofalali/proteus
 claude plugin install proteus@proteus-terminal
 ```
 
@@ -135,9 +135,9 @@ Settings live in `%LOCALAPPDATA%\proteus\config.json`: `font_pt`, `reveal`, `lig
 
 PROTEUS is early: one person's daily terminal, built in the open. Please read this before trusting it with anything.
 
-- **Three views have not been driven by a person yet.** The world view, time scrubbing and `--attach` are tested headless through `proteus shot` (that is how the images above were made). [#5](https://github.com/karimalsalah/proteus/issues/5) asks for the first real try.
-- **Agents' own tool commands are seen as processes, not as output.** Harnesses run each command in a separate process. Routing them into PROTEUS sessions is [#3](https://github.com/karimalsalah/proteus/issues/3).
-- **Command boundaries are built but not switched on** ([#1](https://github.com/karimalsalah/proteus/issues/1)), and agent status is answered but not shown ([#2](https://github.com/karimalsalah/proteus/issues/2)).
+- **Three views have not been driven by a person yet.** The world view, time scrubbing and `--attach` are tested headless through `proteus shot` (that is how the images above were made). [#5](https://github.com/Yousofalali/proteus/issues/5) asks for the first real try.
+- **Agents' own tool commands are seen as processes, not as output.** Harnesses run each command in a separate process. Routing them into PROTEUS sessions is [#3](https://github.com/Yousofalali/proteus/issues/3).
+- **Command boundaries are built but not switched on** ([#1](https://github.com/Yousofalali/proteus/issues/1)), and agent status is answered but not shown ([#2](https://github.com/Yousofalali/proteus/issues/2)).
 - **Undo covers files in the tracked tree only.** Not network, registry, databases or anything in `.gitignore`.
 - **No colour emoji, ligatures or images yet.** Journals are plaintext and hold everything printed, including command lines.
 - **Windows only. No sandbox.** PROTEUS observes; it does not contain.
@@ -158,7 +158,7 @@ pwsh forge\gate.ps1              # full gate: real keys into a test window, benc
 
 ## Contributing
 
-The [good first issues](https://github.com/karimalsalah/proteus/issues?q=is%3Aopen+label%3A%22good+first+issue%22) are small and self-contained. Read [CONTRIBUTING.md](CONTRIBUTING.md): measured claims only, nothing mock in tests, the gate must pass, and say plainly what you did not test. Questions and ideas go in [Discussions](https://github.com/karimalsalah/proteus/discussions).
+The [good first issues](https://github.com/Yousofalali/proteus/issues?q=is%3Aopen+label%3A%22good+first+issue%22) are small and self-contained. Read [CONTRIBUTING.md](CONTRIBUTING.md): measured claims only, nothing mock in tests, the gate must pass, and say plainly what you did not test. Questions and ideas go in [Discussions](https://github.com/Yousofalali/proteus/discussions).
 
 ## Licence
 
