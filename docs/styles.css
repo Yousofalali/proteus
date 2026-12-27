@@ -567,6 +567,14 @@ kbd {
   color: var(--fg);
 }
 
+/* Grid and flex children default to min-width:auto, so a wide child (the
+   1600px screenshot placed in .feature-media) can force the row wider than
+   the viewport. Let the copy and media tracks shrink instead. */
+.feature-copy,
+.feature-media {
+  min-width: 0;
+}
+
 .feature-copy p {
   margin: 0 0 0.9rem;
   color: var(--fg-muted);
@@ -991,6 +999,11 @@ kbd {
   .header-inner {
     flex-wrap: wrap;
     padding-block: 0.75rem;
+  }
+
+  /* Reclaim the browser's 40px figure side margins on phones. */
+  .feature-media .stage-frame {
+    margin-inline: 0;
   }
 
   .nav-links {

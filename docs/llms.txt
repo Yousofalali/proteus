@@ -1,0 +1,28 @@
+# PROTEUS
+
+> A GPU terminal for Windows (Rust, wgpu) that is the system of record for people and AI agents: it journals every session with timestamps, sees every process a session starts through a Windows job object, can undo shell commands with a content-addressed history of the working tree, renders any past moment to PNG, and serves agents over MCP. One self-contained exe that updates itself from signed releases. MIT.
+
+Site: https://yousofalali.github.io/proteus/
+Full reference (README + AGENTS.md + MCP tool reference in one file): https://yousofalali.github.io/proteus/llms-full.txt
+Repository: https://github.com/Yousofalali/proteus
+Releases: https://github.com/Yousofalali/proteus/releases
+Licence: MIT (https://github.com/Yousofalali/proteus/blob/main/LICENSE)
+
+## Start here
+
+- [Home page](https://yousofalali.github.io/proteus/): features, real captured renders, install, MCP setup, measured numbers, what is not done.
+- [Full reference for agents](https://yousofalali.github.io/proteus/llms-full.txt): README, AGENTS.md and the `proteus mcp` tool reference.
+- [README](https://github.com/Yousofalali/proteus/blob/main/README.md): what it does, install, keys, what is not done.
+- [For AI agents](https://github.com/Yousofalali/proteus#for-ai-agents): MCP tools (spawn, send, wait, read, screen, shot, sessions, kill) and how to register the server.
+- [Ledger](https://github.com/Yousofalali/proteus/blob/main/forge/ledger.json): what is done with the evidence for each claim, known issues, measured numbers.
+- [Roadmap](https://github.com/Yousofalali/proteus/blob/main/forge/roadmap.md): ranked next work, each with a success metric and a kill criterion.
+- [CLAUDE.md](https://github.com/Yousofalali/proteus/blob/main/CLAUDE.md): rules and source layout for anyone (person or agent) changing the code.
+
+## Facts
+
+- Install: download PROTEUS.exe from the latest GitHub release; no installer. Scoop manifest at packaging/scoop/proteus.json.
+- Latest stable release: v0.5.5 (2026-11-16). Assets: PROTEUS.exe, proteus-mcp.mcpb, PROTEUS.manifest, PROTEUS.manifest.sig.
+- MCP: `proteus mcp` over stdio; Claude Desktop bundle proteus-mcp.mcpb in each release. The package is listed in the MCP Registry as io.github.karimalsalah/proteus (a public registry namespace that predates the repository move; the repository is Yousofalali/proteus).
+- Platform: Windows 10/11 x64 only. Uses its own bundled ConPTY.
+- Idle cost: 0.00% CPU and zero frames when nothing changes (measured by the gate on every build).
+- Not done: world view, time scrubbing and --attach are tested headless but have not been driven by a person yet; command boundaries are built but off; no colour emoji, ligatures or images; Windows only; no sandbox. See "What is not done" on the home page and in the README.

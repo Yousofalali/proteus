@@ -30,6 +30,8 @@
 
   <link rel="preload" href="fonts/MapleMono-NF-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="fonts/MapleMono-NF-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="alternate" type="text/plain" href="llms.txt" title="PROTEUS index for language models">
+  <link rel="alternate" type="text/plain" href="llms-full.txt" title="PROTEUS full reference for language models">
   <link rel="stylesheet" href="styles.css">
 
   <script type="application/ld+json">
@@ -40,7 +42,7 @@
     "name": "PROTEUS",
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Windows 11",
-    "softwareVersion": "0.5.3",
+    "softwareVersion": "0.5.5",
     "description": "A GPU terminal for Windows that remembers every session, sees every process, undoes shell commands, and gives AI agents a real terminal to drive over MCP. One self-contained exe. No install.",
     "url": "https://yousofalali.github.io/proteus/",
     "downloadUrl": "https://github.com/Yousofalali/proteus/releases/latest/download/PROTEUS.exe",
@@ -731,20 +733,20 @@ proteus update --check           # is there a newer signed release</pre>
 
           <ul class="changelog-list">
             <li>
-              <a class="changelog-ver" href="https://github.com/Yousofalali/proteus/blob/main/CHANGELOG.md#L5">0.5.3</a>
+              <a class="changelog-ver" href="https://github.com/Yousofalali/proteus/blob/main/CHANGELOG.md#L5">0.5.5</a>
+              <p>Security fixes from the adversarial audit: clipboard writes (OSC 52) only while the window has focus, capped at 8 KB and logged; a paste into a program that does not mark pastes never presses Enter by itself; journals open in a running session are never pruned. Plus OSC 8 link opening, reduced-motion support, sound following the default output device, and a wider privacy search in exports.</p>
+            </li>
+            <li>
+              <a class="changelog-ver" href="https://github.com/Yousofalali/proteus/blob/main/CHANGELOG.md#L16">0.5.4</a>
+              <p><code>proteus send --raw</code> types text exactly; <code>proteus shot --journal</code> keeps the recorded grid; builds run on GitHub Actions and are ready for SignPath Foundation signing; Claude Code plugin marketplace in the repository.</p>
+            </li>
+            <li>
+              <a class="changelog-ver" href="https://github.com/Yousofalali/proteus/blob/main/CHANGELOG.md#L24">0.5.3</a>
               <p>Claude Desktop bundle (<code>proteus-mcp.mcpb</code>), MCP Registry listing (<code>io.github.karimalsalah/proteus</code>), Scoop manifest, and sample journals in the repo.</p>
             </li>
             <li>
-              <a class="changelog-ver" href="https://github.com/Yousofalali/proteus/blob/main/CHANGELOG.md#L12">0.5.2</a>
+              <a class="changelog-ver" href="https://github.com/Yousofalali/proteus/blob/main/CHANGELOG.md#L31">0.5.2</a>
               <p>Updater asks GitHub's API for the newest tag rather than relying on the latest-download link (<a href="https://github.com/Yousofalali/proteus/blob/main/forge/ledger.json#L79">ledger#L79</a>).</p>
-            </li>
-            <li>
-              <a class="changelog-ver" href="https://github.com/Yousofalali/proteus/blob/main/CHANGELOG.md#L16">0.5.1</a>
-              <p>First live update delivered and verified byte-identical through the Ed25519 signed channel (<a href="https://github.com/Yousofalali/proteus/blob/main/forge/ledger.json#L79">ledger#L79</a>).</p>
-            </li>
-            <li>
-              <a class="changelog-ver" href="https://github.com/Yousofalali/proteus/blob/main/CHANGELOG.md#L20">0.5.0</a>
-              <p>First public build: signed self-update, job-object process senses, world view, time travel, tree history and undo, MCP server, kitty keyboard, sound from events.</p>
             </li>
           </ul>
         </div>
@@ -763,6 +765,7 @@ proteus update --check           # is there a newer signed release</pre>
           <a href="https://github.com/Yousofalali/proteus/blob/main/CHANGELOG.md">Changelog</a>
           <a href="https://github.com/Yousofalali/proteus/issues?q=is%3Aopen+label%3A%22good+first+issue%22">Good first issues</a>
           <a href="https://github.com/Yousofalali/proteus/discussions">Discussions</a>
+          <a href="llms.txt">llms.txt</a>
           <a href="llms-full.txt">llms-full.txt</a>
           <a href="sitemap.xml">sitemap.xml</a>
         </nav>
