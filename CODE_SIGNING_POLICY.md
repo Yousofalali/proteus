@@ -6,8 +6,8 @@ Free code signing provided by [SignPath.io](https://about.signpath.io/), certifi
 
 ## Team roles
 
-- **Committers and reviewers:** [karimalsalah](https://github.com/karimalsalah)
-- **Approvers** (who approve each signing request): [karimalsalah](https://github.com/karimalsalah)
+- **Committers and reviewers:** [Yousof Almalkawi](https://github.com/Yousofalali)
+- **Approvers** (who approve each signing request): [Yousof Almalkawi](https://github.com/Yousofalali)
 
 Contributions from others reach a release only through a pull request reviewed by a committer.
 

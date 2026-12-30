@@ -23,7 +23,7 @@ Numbers and how each was measured: `forge/ledger.json`. Signed builds: [Releases
 
 ## 0.5.3
 
-- Claude Desktop bundle (`proteus-mcp.mcpb`) in every release; listed in the MCP Registry as `io.github.karimalsalah/proteus`.
+- Claude Desktop bundle (`proteus-mcp.mcpb`) in every release; listed in the MCP Registry.
 - Scoop manifest (`packaging/scoop/proteus.json`).
 - Copies installed by Scoop, winget or Claude Desktop leave updating to their manager.
 - Sample journals ship in the repository again (the world-view tests use them).

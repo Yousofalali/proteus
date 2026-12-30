@@ -1,4 +1,4 @@
-# Lists PROTEUS in the official MCP Registry as io.github.karimalsalah/proteus.
+# Lists PROTEUS in the official MCP Registry as io.github.Yousofalali/proteus.
 # Runs when a release is published (or by hand for a tag). server.json is
 # filled from the release's own proteus-mcp.mcpb, so the hash is the hash of
 # what people download. Authentication is GitHub's OIDC token: no secrets.

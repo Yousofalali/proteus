@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.karimalsalah/proteus",
+  "name": "io.github.Yousofalali/proteus",
   "title": "PROTEUS terminal",
   "description": "Windows terminal sessions for agents: spawn, type, wait without polling, lean reads, screenshots.",
   "version": "@VERSION@",

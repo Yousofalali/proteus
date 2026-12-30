@@ -3,7 +3,8 @@ message: "If you use PROTEUS in research or writing, please cite it."
 title: "PROTEUS: a GPU terminal that is the system of record for people and AI agents"
 type: software
 authors:
-  - alias: karimalsalah
+  - family-names: Almalkawi
+    given-names: Yousof
 repository-code: "https://github.com/Yousofalali/proteus"
 license: MIT
 keywords: [terminal, gpu, windows, ai-agents, mcp, conpty]

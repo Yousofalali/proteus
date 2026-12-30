@@ -112,8 +112,6 @@ claude plugin install proteus@proteus-terminal
 claude mcp add --scope user --transport stdio proteus -- "C:\path\to\PROTEUS.exe" mcp
 ```
 
-It is listed in the [MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.karimalsalah/proteus`.
-
 ## Use
 
 ```powershell

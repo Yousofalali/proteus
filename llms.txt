@@ -22,7 +22,7 @@ Licence: MIT (https://github.com/Yousofalali/proteus/blob/main/LICENSE)
 
 - Install: download PROTEUS.exe from the latest GitHub release; no installer. Scoop manifest at packaging/scoop/proteus.json.
 - Latest stable release: v0.5.5 (2026-11-16). Assets: PROTEUS.exe, proteus-mcp.mcpb, PROTEUS.manifest, PROTEUS.manifest.sig.
-- MCP: `proteus mcp` over stdio; Claude Desktop bundle proteus-mcp.mcpb in each release. The package is listed in the MCP Registry as io.github.karimalsalah/proteus (a public registry namespace that predates the repository move; the repository is Yousofalali/proteus).
+- MCP: `proteus mcp` over stdio; Claude Desktop bundle proteus-mcp.mcpb in each release.
 - Platform: Windows 10/11 x64 only. Uses its own bundled ConPTY.
 - Idle cost: 0.00% CPU and zero frames when nothing changes (measured by the gate on every build).
 - Not done: world view, time scrubbing and --attach are tested headless but have not been driven by a person yet; command boundaries are built but off; no colour emoji, ligatures or images; Windows only; no sandbox. See "What is not done" on the home page and in the README.

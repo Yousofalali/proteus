@@ -83,8 +83,6 @@ Claude Code (or any MCP client):
 claude mcp add --scope user --transport stdio proteus -- "C:\path\to\PROTEUS.exe" mcp
 ```
 
-It is listed in the MCP Registry (https://registry.modelcontextprotocol.io/) as `io.github.karimalsalah/proteus`.
-
 ## Use
 
 ```powershell
@@ -163,7 +161,6 @@ PART 3: AGENT TOOLS SECTION (proteus mcp)
 ================================================================================
 
 Transport: `proteus mcp` over stdio
-MCP Registry ID: `io.github.karimalsalah/proteus`
 Claude Desktop bundle: `proteus-mcp.mcpb` (in https://github.com/Yousofalali/proteus/releases/latest)
 Claude Code registration:
 `claude mcp add --scope user --transport stdio proteus -- "C:\path\to\PROTEUS.exe" mcp`
